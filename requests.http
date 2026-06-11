@@ -1,0 +1,10 @@
+GET http://localhost:3000/
+
+GET http://localhost:3000/api/health
+
+GET http://localhost:3000/api/leituras?page=1&limit=5
+
+POST http://localhost:3000/api/leituras
+Content-Type: application/json
+
+{"station_id":"EM-TESTE-01","timestamp":"2026-06-01T08:00:00-03:00","temperature_c":26.7,"humidity_pct":72.4}

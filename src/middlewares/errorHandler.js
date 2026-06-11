@@ -1,0 +1,1 @@
+module.exports=(e,req,res,next)=>res.status(e.status||500).json({success:false,message:e.message});

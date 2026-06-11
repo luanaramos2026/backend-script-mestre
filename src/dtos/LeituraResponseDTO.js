@@ -1,0 +1,1 @@
+module.exports=l=>({id:l.id,station_id:l.station_id,timestamp:l.timestamp,temperature_c:l.temperature_c,humidity_pct:l.humidity_pct});

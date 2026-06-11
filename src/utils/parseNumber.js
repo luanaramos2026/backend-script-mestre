@@ -1,0 +1,1 @@
+module.exports=v=>Number(String(v).replace(',','.'));
